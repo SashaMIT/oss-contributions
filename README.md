@@ -1967,6 +1967,16 @@ Merged only. Detail lives on each PR.
         <a href="https://github.com/sourcegraph/go-diff/pull/100">#100</a>
       </td>
     </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/parquet-go.png" width="40" height="40" alt="parquet-go">
+        <strong><a href="https://github.com/parquet-go/parquet-go">parquet-go/parquet-go</a></strong><br>
+        Go package to read and write Parquet files
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/parquet-go/parquet-go/pull/619">#619</a>
+      </td>
+    </tr>
   </tbody>
 </table>
 
