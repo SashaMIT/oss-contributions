@@ -1974,7 +1974,8 @@ Merged only. Detail lives on each PR.
         Go package to read and write Parquet files
       </td>
       <td valign="middle">
-        <a href="https://github.com/parquet-go/parquet-go/pull/619">#619</a>
+        <a href="https://github.com/parquet-go/parquet-go/pull/619">#619</a> ·
+        <a href="https://github.com/parquet-go/parquet-go/pull/620">#620</a>
       </td>
     </tr>
   </tbody>
