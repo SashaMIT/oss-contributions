@@ -101,7 +101,9 @@ Merged only. Detail lives on each PR.
         <a href="https://github.com/NVIDIA/nvidia-container-toolkit/pull/2117">nvidia-container-toolkit#2117</a> ·
         <a href="https://github.com/NVIDIA-NeMo/Curator/pull/2468">Curator#2468</a> ·
         <a href="https://github.com/NVIDIA/k8s-test-infra/pull/972">k8s-test-infra#972</a> ·
-        <a href="https://github.com/NVIDIA/DALI/pull/6515">DALI#6515</a>
+        <a href="https://github.com/NVIDIA/DALI/pull/6515">DALI#6515</a> ·
+        <a href="https://github.com/NVIDIA/Model-Optimizer/pull/2603">Model-Optimizer#2603</a> ·
+        <a href="https://github.com/ashhart/TensorFold/pull/4722">TensorFold#4722</a>
       </td>
     </tr>
     <tr>
@@ -1976,6 +1978,86 @@ Merged only. Detail lives on each PR.
       <td valign="middle">
         <a href="https://github.com/parquet-go/parquet-go/pull/619">#619</a> ·
         <a href="https://github.com/parquet-go/parquet-go/pull/620">#620</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/speech_recognition.png" width="40" height="40" alt="speech_recognition">
+        <strong><a href="https://github.com/Uberi/speech_recognition">Uberi/speech_recognition</a></strong><br>
+        Speech recognition for Python, online and offline
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/Uberi/speech_recognition/pull/912">#912</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/money.png" width="40" height="40" alt="money">
+        <strong><a href="https://github.com/elixirmoney/money">elixirmoney/money</a></strong><br>
+        Elixir library for working with money
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/elixirmoney/money/pull/254">#254</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/piper1-gpl.png" width="40" height="40" alt="piper">
+        <strong><a href="https://github.com/OHF-Voice/piper1-gpl">OHF-Voice/piper1-gpl</a></strong><br>
+        Fast local neural text to speech
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/OHF-Voice/piper1-gpl/pull/313">#313</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/pycardano.png" width="40" height="40" alt="pycardano">
+        <strong><a href="https://github.com/Python-Cardano/pycardano">Python-Cardano/pycardano</a></strong><br>
+        Lightweight Cardano library for Python
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/Python-Cardano/pycardano/pull/506">#506</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/transformersjs.png" width="40" height="40" alt="transformers.js">
+        <strong><a href="https://github.com/huggingface/transformers.js">huggingface/transformers.js</a></strong><br>
+        Transformers in the browser
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/huggingface/transformers.js/pull/1781">#1781</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/torchmetrics.png" width="40" height="40" alt="torchmetrics">
+        <strong><a href="https://github.com/Lightning-AI/torchmetrics">Lightning-AI/torchmetrics</a></strong><br>
+        Metrics for PyTorch
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/Lightning-AI/torchmetrics/pull/3522">#3522</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/natural.png" width="40" height="40" alt="natural">
+        <strong><a href="https://github.com/maruel/natural">maruel/natural</a></strong><br>
+        Natural sort for Go
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/maruel/natural/pull/9">#9</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/tsfresh.png" width="40" height="40" alt="tsfresh">
+        <strong><a href="https://github.com/blue-yonder/tsfresh">blue-yonder/tsfresh</a></strong><br>
+        Feature extraction from time series
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/blue-yonder/tsfresh/pull/1132">#1132</a>
       </td>
     </tr>
   </tbody>
