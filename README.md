@@ -1992,7 +1992,7 @@ Merged only. Detail lives on each PR.
     </tr>
     <tr>
       <td valign="middle">
-        <img src="logos/money.png" width="40" height="40" alt="money">
+        <img src="logos/elixirmoney.png" width="40" height="40" alt="money">
         <strong><a href="https://github.com/elixirmoney/money">elixirmoney/money</a></strong><br>
         Elixir library for working with money
       </td>
