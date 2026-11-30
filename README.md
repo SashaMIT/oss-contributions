@@ -102,8 +102,17 @@ Merged only. Detail lives on each PR.
         <a href="https://github.com/NVIDIA-NeMo/Curator/pull/2468">Curator#2468</a> ·
         <a href="https://github.com/NVIDIA/k8s-test-infra/pull/972">k8s-test-infra#972</a> ·
         <a href="https://github.com/NVIDIA/DALI/pull/6515">DALI#6515</a> ·
-        <a href="https://github.com/NVIDIA/Model-Optimizer/pull/2603">Model-Optimizer#2603</a> ·
-        <a href="https://github.com/ashhart/TensorFold/pull/4722">TensorFold#4722</a>
+        <a href="https://github.com/NVIDIA/Model-Optimizer/pull/2603">Model-Optimizer#2603</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/tensorfold.png" width="40" height="40" alt="TensorFold">
+        <strong><a href="https://github.com/ashhart/TensorFold">ashhart/TensorFold</a></strong><br>
+        LLM inference engine for Metal, CUDA and Vulkan
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/ashhart/TensorFold/pull/4722">#4722</a>
       </td>
     </tr>
     <tr>
