@@ -102,7 +102,8 @@ Merged only. Detail lives on each PR.
         <a href="https://github.com/NVIDIA-NeMo/Curator/pull/2468">Curator#2468</a> ·
         <a href="https://github.com/NVIDIA/k8s-test-infra/pull/972">k8s-test-infra#972</a> ·
         <a href="https://github.com/NVIDIA/DALI/pull/6515">DALI#6515</a> ·
-        <a href="https://github.com/NVIDIA/Model-Optimizer/pull/2603">Model-Optimizer#2603</a>
+        <a href="https://github.com/NVIDIA/Model-Optimizer/pull/2603">Model-Optimizer#2603</a> ·
+        <a href="https://github.com/NVIDIA/NeMo-text-processing/pull/507">NeMo-text-processing#507</a>
       </td>
     </tr>
     <tr>
@@ -2067,6 +2068,107 @@ Merged only. Detail lives on each PR.
       </td>
       <td valign="middle">
         <a href="https://github.com/blue-yonder/tsfresh/pull/1132">#1132</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/grafana.png" width="40" height="40" alt="Grafana">
+        <strong><a href="https://github.com/grafana/grafana-influxdb-datasource">grafana/grafana-influxdb-datasource</a></strong><br>
+        Grafana InfluxDB datasource plugin
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/grafana/grafana-influxdb-datasource/pull/131">#131</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/nodejs.png" width="40" height="40" alt="Node.js">
+        <strong><a href="https://github.com/nodejs/node">nodejs/node</a></strong><br>
+        Node.js JavaScript runtime
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/nodejs/node/pull/65204">#65204</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/tailscale.png" width="40" height="40" alt="Tailscale">
+        <strong><a href="https://github.com/tailscale/hujson">tailscale/hujson</a></strong><br>
+        JSON with comments and trailing commas
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/tailscale/hujson/pull/55">#55</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/dfenet.png" width="40" height="40" alt="DFe.NET">
+        <strong><a href="https://github.com/ZeusAutomacao/DFe.NET">ZeusAutomacao/DFe.NET</a></strong><br>
+        Brazilian electronic invoice library
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/ZeusAutomacao/DFe.NET/pull/1720">#1720</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/iban-validation.png" width="40" height="40" alt="iban-validation">
+        <strong><a href="https://github.com/jschaedl/iban-validation">jschaedl/iban-validation</a></strong><br>
+        IBAN validation library
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/jschaedl/iban-validation/pull/129">#129</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/aws.png" width="40" height="40" alt="AWS">
+        <strong><a href="https://github.com/aws/smithy-go">aws/smithy-go</a></strong><br>
+        Smithy code generators for Go
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/aws/smithy-go/pull/728">#728</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/acmez.png" width="40" height="40" alt="acmez">
+        <strong><a href="https://github.com/mholt/acmez">mholt/acmez</a></strong><br>
+        ACME client library for Go
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/mholt/acmez/pull/62">#62</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/commerceguys.png" width="40" height="40" alt="Commerce Guys">
+        <strong><a href="https://github.com/commerceguys/intl">commerceguys/intl</a></strong><br>
+        PHP internationalization library
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/commerceguys/intl/pull/101">#101</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/python-stdnum.png" width="40" height="40" alt="python-stdnum">
+        <strong><a href="https://github.com/arthurdejong/python-stdnum">arthurdejong/python-stdnum</a></strong><br>
+        Standard number parsing and validation
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/arthurdejong/python-stdnum/commit/9258587b11678b24c69a9e489497597087691b45">9258587</a> ·
+        <a href="https://github.com/arthurdejong/python-stdnum/pull/520">#520</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/openzeppelin.png" width="40" height="40" alt="OpenZeppelin">
+        <strong><a href="https://github.com/OpenZeppelin/openzeppelin-contracts">OpenZeppelin/openzeppelin-contracts</a></strong><br>
+        Library for secure smart contract development
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/OpenZeppelin/openzeppelin-contracts/pull/6671">#6671</a>
       </td>
     </tr>
   </tbody>
