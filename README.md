@@ -660,7 +660,9 @@ Merged only. Detail lives on each PR.
         PHP validation library
       </td>
       <td valign="middle">
-        <a href="https://github.com/Respect/Validation/pull/1865">#1865</a>
+        <a href="https://github.com/Respect/Validation/pull/1865">#1865</a> ·
+        <a href="https://github.com/Respect/Validation/commit/e8e8864df9289aad06fe1bbd6dbc3e6063f01241">e8e8864</a>
+        (credit for <a href="https://github.com/Respect/Validation/pull/1867">#1867</a>)
       </td>
     </tr>
     <tr>
@@ -2169,6 +2171,46 @@ Merged only. Detail lives on each PR.
       </td>
       <td valign="middle">
         <a href="https://github.com/OpenZeppelin/openzeppelin-contracts/pull/6671">#6671</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/dex.png" width="40" height="40" alt="Dex">
+        <strong><a href="https://github.com/dexidp/dex">dexidp/dex</a></strong><br>
+        Federated OpenID Connect provider
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/dexidp/dex/pull/4963">#4963</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/cockroachdb.png" width="40" height="40" alt="CockroachDB">
+        <strong><a href="https://github.com/cockroachdb/apd">cockroachdb/apd</a></strong><br>
+        Arbitrary-precision decimal arithmetic for Go
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/cockroachdb/apd/pull/158">#158</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/php-sepa-xml.png" width="40" height="40" alt="php-sepa-xml">
+        <strong><a href="https://github.com/php-sepa-xml/php-sepa-xml">php-sepa-xml/php-sepa-xml</a></strong><br>
+        PHP library for SEPA XML payment files
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/php-sepa-xml/php-sepa-xml/pull/259">#259</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/ibantools.png" width="40" height="40" alt="ibantools">
+        <strong><a href="https://github.com/Simplify/ibantools">Simplify/ibantools</a></strong><br>
+        IBAN and bank-account validation for JavaScript
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/Simplify/ibantools/pull/693">#693</a>
       </td>
     </tr>
   </tbody>
