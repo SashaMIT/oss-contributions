@@ -2180,7 +2180,8 @@ Merged only. Detail lives on each PR.
         Federated OpenID Connect provider
       </td>
       <td valign="middle">
-        <a href="https://github.com/dexidp/dex/pull/4963">#4963</a>
+        <a href="https://github.com/dexidp/dex/pull/4963">#4963</a> ·
+        <a href="https://github.com/dexidp/dex/pull/4962">#4962</a>
       </td>
     </tr>
     <tr>
@@ -2211,6 +2212,16 @@ Merged only. Detail lives on each PR.
       </td>
       <td valign="middle">
         <a href="https://github.com/Simplify/ibantools/pull/693">#693</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/distribution.png" width="40" height="40" alt="distribution">
+        <strong><a href="https://github.com/distribution/reference">distribution/reference</a></strong><br>
+        Go types for image references in distribution
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/distribution/reference/pull/29">#29</a>
       </td>
     </tr>
   </tbody>
