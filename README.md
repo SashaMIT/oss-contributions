@@ -2224,6 +2224,16 @@ Merged only. Detail lives on each PR.
         <a href="https://github.com/distribution/reference/pull/29">#29</a>
       </td>
     </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/opentelemetry-collector-contrib.png" width="40" height="40" alt="OpenTelemetry Collector Contrib">
+        <strong><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib">open-telemetry/opentelemetry-collector-contrib</a></strong><br>
+        Contrib repository for the OpenTelemetry Collector
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/51967">#51967</a>
+      </td>
+    </tr>
   </tbody>
 </table>
 
