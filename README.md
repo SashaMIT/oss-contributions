@@ -129,12 +129,13 @@ Merged only. Detail lives on each PR.
     </tr>
     <tr>
       <td valign="middle">
-        <img src="logos/transformersjs.png" width="40" height="40" alt="transformers.js">
-        <strong><a href="https://github.com/huggingface/transformers.js">huggingface/transformers.js</a></strong><br>
-        Transformers in the browser
+        <img src="logos/transformersjs.png" width="40" height="40" alt="Hugging Face">
+        <strong><a href="https://github.com/huggingface">huggingface</a></strong><br>
+        Hugging Face
       </td>
       <td valign="middle">
-        <a href="https://github.com/huggingface/transformers.js/pull/1781">#1781</a>
+        <a href="https://github.com/huggingface/transformers.js/pull/1781">transformers.js#1781</a> ·
+        <a href="https://github.com/huggingface/lerobot/pull/4810">lerobot#4810</a>
       </td>
     </tr>
     <tr>
@@ -248,14 +249,15 @@ Merged only. Detail lives on each PR.
     </tr>
     <tr>
       <td valign="middle">
-        <img src="logos/sparkdash.png" width="40" height="40" alt="sparkDash">
-        <strong><a href="https://github.com/MiaAI-Lab/sparkDash">MiaAI-Lab/sparkDash</a></strong><br>
-        Monitoring dashboard for DGX Spark
+        <img src="logos/miaai.png" width="40" height="40" alt="MiaAI Lab">
+        <strong><a href="https://github.com/MiaAI-Lab">MiaAI-Lab</a></strong><br>
+        MiaAI Lab
       </td>
       <td valign="middle">
-        <a href="https://github.com/MiaAI-Lab/sparkDash/pull/117">#117</a>
-        <a href="https://github.com/MiaAI-Lab/sparkDash/pull/128">#128</a>
-        <a href="https://github.com/MiaAI-Lab/sparkDash/pull/129">#129</a>
+        <a href="https://github.com/MiaAI-Lab/sparkDash/pull/117">sparkDash#117</a> ·
+        <a href="https://github.com/MiaAI-Lab/sparkDash/pull/128">sparkDash#128</a> ·
+        <a href="https://github.com/MiaAI-Lab/sparkDash/pull/129">sparkDash#129</a> ·
+        <a href="https://github.com/MiaAI-Lab/Qwen3.8-27B-16gb-NVIDIA-GPUs-one-click-install/pull/12">Qwen-install#12</a>
       </td>
     </tr>
     <tr>
@@ -300,11 +302,12 @@ Merged only. Detail lives on each PR.
     <tr>
       <td valign="middle">
         <img src="logos/interledger.png" width="40" height="40" alt="Interledger">
-        <strong><a href="https://github.com/interledger/rafiki">interledger/rafiki</a></strong><br>
-        Open Payments / Interledger wallet and account-servicing entity toolkit
+        <strong><a href="https://github.com/interledger">interledger</a></strong><br>
+        Interledger and Open Payments
       </td>
       <td valign="middle">
-        <a href="https://github.com/interledger/rafiki/pull/3962">#3962</a>
+        <a href="https://github.com/interledger/rafiki/pull/3962">rafiki#3962</a> ·
+        <a href="https://github.com/interledger/open-payments-php/pull/9">open-payments-php#9</a>
       </td>
     </tr>
     <tr>
@@ -470,11 +473,12 @@ Merged only. Detail lives on each PR.
     <tr>
       <td valign="middle">
         <img src="logos/celestiaorg.png" width="40" height="40" alt="Celestia">
-        <strong><a href="https://github.com/celestiaorg/celestia-app">celestiaorg/celestia-app</a></strong><br>
-        Celestia consensus application
+        <strong><a href="https://github.com/celestiaorg">celestiaorg</a></strong><br>
+        Celestia
       </td>
       <td valign="middle">
-        <a href="https://github.com/celestiaorg/celestia-app/pull/7669">#7669</a>
+        <a href="https://github.com/celestiaorg/celestia-app/pull/7669">app#7669</a> ·
+        <a href="https://github.com/celestiaorg/celestia-node/pull/5157">node#5157</a>
       </td>
     </tr>
     <tr>
@@ -541,23 +545,14 @@ Merged only. Detail lives on each PR.
     </tr>
     <tr>
       <td valign="middle">
-        <img src="logos/celestiaorg.png" width="40" height="40" alt="Celestia">
-        <strong><a href="https://github.com/celestiaorg/celestia-node">celestiaorg/celestia-node</a></strong><br>
-        Celestia data availability node
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/celestiaorg/celestia-node/pull/5157">#5157</a>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle">
         <img src="logos/filecoin-project.png" width="40" height="40" alt="Filecoin">
-        <strong><a href="https://github.com/filecoin-project/lotus">filecoin-project/lotus</a></strong><br>
-        Filecoin reference node (Lotus)
+        <strong><a href="https://github.com/filecoin-project">filecoin-project</a></strong><br>
+        Filecoin
       </td>
       <td valign="middle">
-        <a href="https://github.com/filecoin-project/lotus/pull/13745">#13745</a> ·
-        <a href="https://github.com/filecoin-project/lotus/pull/13746">#13746</a>
+        <a href="https://github.com/filecoin-project/lotus/pull/13745">lotus#13745</a> ·
+        <a href="https://github.com/filecoin-project/lotus/pull/13746">lotus#13746</a> ·
+        <a href="https://github.com/filecoin-project/venus/pull/6568">venus#6568</a>
       </td>
     </tr>
     <tr>
@@ -592,14 +587,16 @@ Merged only. Detail lives on each PR.
     </tr>
     <tr>
       <td valign="middle">
-        <img src="logos/apeworx.png" width="40" height="40" alt="Ape">
-        <strong><a href="https://github.com/ApeWorX/ape">ApeWorX/ape</a></strong><br>
-        Python framework for interacting with blockchain networks
+        <img src="logos/apeworx.png" width="40" height="40" alt="ApeWorX">
+        <strong><a href="https://github.com/ApeWorX">ApeWorX</a></strong><br>
+        Python tools for Ethereum and other chains
       </td>
       <td valign="middle">
-        <a href="https://github.com/ApeWorX/ape/pull/2804">#2804</a> ·
-        <a href="https://github.com/ApeWorX/ape/pull/2807">#2807</a> ·
-        <a href="https://github.com/ApeWorX/ethpm-types/pull/163">ethpm-types#163</a>
+        <a href="https://github.com/ApeWorX/ape/pull/2804">ape#2804</a> ·
+        <a href="https://github.com/ApeWorX/ape/pull/2807">ape#2807</a> ·
+        <a href="https://github.com/ApeWorX/ethpm-types/pull/163">ethpm-types#163</a> ·
+        <a href="https://github.com/ApeWorX/eth-pydantic-types/pull/37">eth-pydantic-types#37</a> ·
+        <a href="https://github.com/ApeWorX/web3.py/pull/3882">web3.py#3882</a>
       </td>
     </tr>
     <tr>
@@ -838,12 +835,14 @@ Merged only. Detail lives on each PR.
     </tr>
     <tr>
       <td valign="middle">
-        <img src="logos/opening-hours.jpg" width="40" height="40" alt="opening-hours">
-        <strong><a href="https://github.com/spatie/opening-hours">spatie/opening-hours</a></strong><br>
-        PHP library for querying opening hours
+        <img src="logos/spatie.png" width="40" height="40" alt="Spatie">
+        <strong><a href="https://github.com/spatie">spatie</a></strong><br>
+        PHP packages for dates, holidays, and opening hours
       </td>
       <td valign="middle">
-        <a href="https://github.com/spatie/opening-hours/pull/283">#283</a>
+        <a href="https://github.com/spatie/opening-hours/pull/283">opening-hours#283</a> ·
+        <a href="https://github.com/spatie/holidays/pull/344">holidays#344</a> ·
+        <a href="https://github.com/spatie/period/pull/154">period#154</a>
       </td>
     </tr>
     <tr>
@@ -868,12 +867,13 @@ Merged only. Detail lives on each PR.
     </tr>
     <tr>
       <td valign="middle">
-        <img src="logos/llama-rn.png" width="40" height="40" alt="llama.rn">
-        <strong><a href="https://github.com/mybigday/llama.rn">mybigday/llama.rn</a></strong><br>
-        React Native bindings for llama.cpp
+        <img src="logos/llama-rn.png" width="40" height="40" alt="mybigday">
+        <strong><a href="https://github.com/mybigday">mybigday</a></strong><br>
+        React Native bindings for llama.cpp and whisper.cpp
       </td>
       <td valign="middle">
-        <a href="https://github.com/mybigday/llama.rn/pull/406">#406</a>
+        <a href="https://github.com/mybigday/llama.rn/pull/406">llama.rn#406</a> ·
+        <a href="https://github.com/mybigday/whisper.rn/pull/338">whisper.rn#338</a>
       </td>
     </tr>
     <tr>
@@ -938,16 +938,6 @@ Merged only. Detail lives on each PR.
     </tr>
     <tr>
       <td valign="middle">
-        <img src="logos/eth-pydantic-types.png" width="40" height="40" alt="eth-pydantic-types">
-        <strong><a href="https://github.com/ApeWorX/eth-pydantic-types">ApeWorX/eth-pydantic-types</a></strong><br>
-        ETH Pydantic types
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/ApeWorX/eth-pydantic-types/pull/37">#37</a>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle">
         <img src="logos/koboldcpp.png" width="40" height="40" alt="koboldcpp">
         <strong><a href="https://github.com/LostRuins/koboldcpp">LostRuins/koboldcpp</a></strong><br>
         Run GGUF models with a KoboldAI UI
@@ -1008,16 +998,6 @@ Merged only. Detail lives on each PR.
     </tr>
     <tr>
       <td valign="middle">
-        <img src="logos/whisper-rn.png" width="40" height="40" alt="whisper.rn">
-        <strong><a href="https://github.com/mybigday/whisper.rn">mybigday/whisper.rn</a></strong><br>
-        React Native binding of whisper.cpp
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/mybigday/whisper.rn/pull/338">#338</a>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle">
         <img src="logos/php-swiss-qr-bill.png" width="40" height="40" alt="php-swiss-qr-bill">
         <strong><a href="https://github.com/sprain/php-swiss-qr-bill">sprain/php-swiss-qr-bill</a></strong><br>
         Create Swiss QR bills in PHP
@@ -1054,16 +1034,6 @@ Merged only. Detail lives on each PR.
       </td>
       <td valign="middle">
         <a href="https://github.com/RubyMoney/money/pull/1231">#1231</a>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle">
-        <img src="logos/web3py.png" width="40" height="40" alt="web3.py">
-        <strong><a href="https://github.com/ApeWorX/web3.py">ApeWorX/web3.py</a></strong><br>
-        Python interface for Ethereum
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/ApeWorX/web3.py/pull/3882">#3882</a>
       </td>
     </tr>
     <tr>
@@ -1299,14 +1269,14 @@ Merged only. Detail lives on each PR.
     </tr>
     <tr>
       <td valign="middle">
-        <img src="logos/xpath.png" width="40" height="40" alt="xpath">
-        <strong><a href="https://github.com/antchfx/xpath">antchfx/xpath</a></strong><br>
-        XPath queries for Go
+        <img src="logos/xpath.png" width="40" height="40" alt="antchfx">
+        <strong><a href="https://github.com/antchfx">antchfx</a></strong><br>
+        XPath and JSON query libraries for Go
       </td>
       <td valign="middle">
-        <a href="https://github.com/antchfx/xpath/pull/147">#147</a>
-        ·
-        <a href="https://github.com/antchfx/xpath/pull/158">#158</a>
+        <a href="https://github.com/antchfx/xpath/pull/147">xpath#147</a> ·
+        <a href="https://github.com/antchfx/xpath/pull/158">xpath#158</a> ·
+        <a href="https://github.com/antchfx/jsonquery/pull/28">jsonquery#28</a>
       </td>
     </tr>
     <tr>
@@ -1421,16 +1391,6 @@ Merged only. Detail lives on each PR.
     </tr>
     <tr>
       <td valign="middle">
-        <img src="logos/interledger.png" width="40" height="40" alt="Open Payments">
-        <strong><a href="https://github.com/interledger/open-payments-php">interledger/open-payments-php</a></strong><br>
-        PHP client for Open Payments
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/interledger/open-payments-php/pull/9">#9</a>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle">
         <img src="logos/php-prices.png" width="40" height="40" alt="php-prices">
         <strong><a href="https://github.com/whitecube/php-prices">whitecube/php-prices</a></strong><br>
         PHP library for monetary prices
@@ -1467,26 +1427,6 @@ Merged only. Detail lives on each PR.
       </td>
       <td valign="middle">
         <a href="https://github.com/bitpay/java-bitpay-client/pull/473">#473</a>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle">
-        <img src="logos/miaai.png" width="40" height="40" alt="MiaAI Lab">
-        <strong><a href="https://github.com/MiaAI-Lab/Qwen3.8-27B-16gb-NVIDIA-GPUs-one-click-install">MiaAI-Lab/Qwen3.8-27B-16gb-NVIDIA-GPUs-one-click-install</a></strong><br>
-        One-click Qwen install for 16GB NVIDIA GPUs
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/MiaAI-Lab/Qwen3.8-27B-16gb-NVIDIA-GPUs-one-click-install/pull/12">#12</a>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle">
-        <img src="logos/jsonquery.png" width="40" height="40" alt="jsonquery">
-        <strong><a href="https://github.com/antchfx/jsonquery">antchfx/jsonquery</a></strong><br>
-        XPath-style queries for JSON
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/antchfx/jsonquery/pull/28">#28</a>
       </td>
     </tr>
     <tr>
@@ -1553,12 +1493,13 @@ Merged only. Detail lives on each PR.
     </tr>
     <tr>
       <td valign="middle">
-        <img src="logos/lldp.png" width="40" height="40" alt="lldp">
-        <strong><a href="https://github.com/mdlayher/lldp">mdlayher/lldp</a></strong><br>
-        Link Layer Discovery Protocol frames
+        <img src="logos/lldp.png" width="40" height="40" alt="mdlayher">
+        <strong><a href="https://github.com/mdlayher">mdlayher</a></strong><br>
+        Go libraries for LLDP and NDP
       </td>
       <td valign="middle">
-        <a href="https://github.com/mdlayher/lldp/pull/1">#1</a>
+        <a href="https://github.com/mdlayher/lldp/pull/1">lldp#1</a> ·
+        <a href="https://github.com/mdlayher/ndp/pull/33">ndp#33</a>
       </td>
     </tr>
     <tr>
@@ -1633,12 +1574,14 @@ Merged only. Detail lives on each PR.
     </tr>
     <tr>
       <td valign="middle">
-        <img src="logos/opentelemetry-go-contrib.png" width="40" height="40" alt="OpenTelemetry Go contrib">
-        <strong><a href="https://github.com/open-telemetry/opentelemetry-go-contrib">open-telemetry/opentelemetry-go-contrib</a></strong><br>
-        OpenTelemetry instrumentation for Go
+        <img src="logos/opentelemetry-go-contrib.png" width="40" height="40" alt="OpenTelemetry">
+        <strong><a href="https://github.com/open-telemetry">open-telemetry</a></strong><br>
+        OpenTelemetry
       </td>
       <td valign="middle">
-        <a href="https://github.com/open-telemetry/opentelemetry-go-contrib/pull/9886">#9886</a>
+        <a href="https://github.com/open-telemetry/opentelemetry-go-contrib/pull/9886">go-contrib#9886</a> ·
+        <a href="https://github.com/open-telemetry/opentelemetry-go/pull/9181">go#9181</a> ·
+        <a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/51967">collector-contrib#51967</a>
       </td>
     </tr>
     <tr>
@@ -1659,16 +1602,6 @@ Merged only. Detail lives on each PR.
       </td>
       <td valign="middle">
         <a href="https://github.com/insomniacslk/dhcp/pull/602">#602</a>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle">
-        <img src="logos/opentelemetry-go.png" width="40" height="40" alt="OpenTelemetry Go">
-        <strong><a href="https://github.com/open-telemetry/opentelemetry-go">open-telemetry/opentelemetry-go</a></strong><br>
-        OpenTelemetry API and SDK for Go
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/open-telemetry/opentelemetry-go/pull/9181">#9181</a>
       </td>
     </tr>
     <tr>
@@ -1729,16 +1662,6 @@ Merged only. Detail lives on each PR.
       </td>
       <td valign="middle">
         <a href="https://github.com/bloxbean/cardano-client-lib/pull/679">#679</a>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle">
-        <img src="logos/ndp.png" width="40" height="40" alt="ndp">
-        <strong><a href="https://github.com/mdlayher/ndp">mdlayher/ndp</a></strong><br>
-        Neighbor Discovery Protocol in Go
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/mdlayher/ndp/pull/33">#33</a>
       </td>
     </tr>
     <tr>
@@ -1823,36 +1746,6 @@ Merged only. Detail lives on each PR.
     </tr>
     <tr>
       <td valign="middle">
-        <img src="logos/spatie.png" width="40" height="40" alt="Spatie holidays">
-        <strong><a href="https://github.com/spatie/holidays">spatie/holidays</a></strong><br>
-        Public holiday dates
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/spatie/holidays/pull/344">#344</a>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle">
-        <img src="logos/spatie.png" width="40" height="40" alt="Spatie period">
-        <strong><a href="https://github.com/spatie/period">spatie/period</a></strong><br>
-        Complex period comparisons
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/spatie/period/pull/154">#154</a>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle">
-        <img src="logos/lerobot.png" width="40" height="40" alt="LeRobot">
-        <strong><a href="https://github.com/huggingface/lerobot">huggingface/lerobot</a></strong><br>
-        End-to-end libraries for robot learning
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/huggingface/lerobot/pull/4810">#4810</a>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle">
         <img src="logos/quagga2.png" width="40" height="40" alt="quagga2">
         <strong><a href="https://github.com/ericblade/quagga2">ericblade/quagga2</a></strong><br>
         Barcode scanner for the browser
@@ -1899,16 +1792,6 @@ Merged only. Detail lives on each PR.
       </td>
       <td valign="middle">
         <a href="https://github.com/aeon-toolkit/aeon/pull/3881">#3881</a>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle">
-        <img src="logos/venus.png" width="40" height="40" alt="Venus">
-        <strong><a href="https://github.com/filecoin-project/venus">filecoin-project/venus</a></strong><br>
-        Filecoin full node in Go
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/filecoin-project/venus/pull/6568">#6568</a>
       </td>
     </tr>
     <tr>
@@ -2222,16 +2105,6 @@ Merged only. Detail lives on each PR.
       </td>
       <td valign="middle">
         <a href="https://github.com/distribution/reference/pull/29">#29</a>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle">
-        <img src="logos/opentelemetry-collector-contrib.png" width="40" height="40" alt="OpenTelemetry Collector Contrib">
-        <strong><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib">open-telemetry/opentelemetry-collector-contrib</a></strong><br>
-        Contrib repository for the OpenTelemetry Collector
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/51967">#51967</a>
       </td>
     </tr>
     <tr>
