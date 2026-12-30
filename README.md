@@ -129,6 +129,77 @@ Merged only. Detail lives on each PR.
     </tr>
     <tr>
       <td valign="middle">
+        <img src="logos/transformersjs.png" width="40" height="40" alt="transformers.js">
+        <strong><a href="https://github.com/huggingface/transformers.js">huggingface/transformers.js</a></strong><br>
+        Transformers in the browser
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/huggingface/transformers.js/pull/1781">#1781</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/nodejs.png" width="40" height="40" alt="Node.js">
+        <strong><a href="https://github.com/nodejs/node">nodejs/node</a></strong><br>
+        Node.js JavaScript runtime
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/nodejs/node/pull/65204">#65204</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/tailscale.png" width="40" height="40" alt="Tailscale">
+        <strong><a href="https://github.com/tailscale/hujson">tailscale/hujson</a></strong><br>
+        JSON with comments and trailing commas
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/tailscale/hujson/pull/55">#55</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/aws.png" width="40" height="40" alt="AWS">
+        <strong><a href="https://github.com/aws/smithy-go">aws/smithy-go</a></strong><br>
+        Smithy code generators for Go
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/aws/smithy-go/pull/728">#728</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/google-cloud-go.png" width="40" height="40" alt="Google Cloud Go">
+        <strong><a href="https://github.com/googleapis/google-cloud-go">googleapis/google-cloud-go</a></strong><br>
+        Google Cloud client libraries for Go
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/googleapis/google-cloud-go/pull/20659">#20659</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/openclaw.png" width="40" height="40" alt="OpenClaw">
+        <strong><a href="https://github.com/openclaw/openclaw">openclaw/openclaw</a></strong><br>
+        Personal AI assistant
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/openclaw/openclaw/pull/165531">#165531</a> ·
+        <a href="https://github.com/openclaw/openclaw/pull/165523">#165523</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/sensevoice.png" width="40" height="40" alt="SenseVoice">
+        <strong><a href="https://github.com/QwenAudio/SenseVoice">QwenAudio/SenseVoice</a></strong><br>
+        Speech recognition model
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/QwenAudio/SenseVoice/pull/358">#358</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
         <img src="logos/decentralized-identity.png" width="40" height="40" alt="DIF">
         <strong><a href="https://github.com/decentralized-identity/did-jwt">decentralized-identity/did-jwt</a></strong><br>
         DIF JWT library for DID authentication (exp, nbf, iat)
@@ -1047,16 +1118,6 @@ Merged only. Detail lives on each PR.
     </tr>
     <tr>
       <td valign="middle">
-        <img src="logos/sensevoice.png" width="40" height="40" alt="SenseVoice">
-        <strong><a href="https://github.com/QwenAudio/SenseVoice">QwenAudio/SenseVoice</a></strong><br>
-        Speech recognition model
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/QwenAudio/SenseVoice/pull/358">#358</a>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle">
         <img src="logos/tslearn.png" width="40" height="40" alt="tslearn">
         <strong><a href="https://github.com/tslearn-team/tslearn">tslearn-team/tslearn</a></strong><br>
         Machine learning for time series
@@ -1286,17 +1347,6 @@ Merged only. Detail lives on each PR.
       </td>
       <td valign="middle">
         <a href="https://github.com/dongri/phonenumber/pull/56">#56</a>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle">
-        <img src="logos/openclaw.png" width="40" height="40" alt="OpenClaw">
-        <strong><a href="https://github.com/openclaw/openclaw">openclaw/openclaw</a></strong><br>
-        Personal AI assistant
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/openclaw/openclaw/pull/165531">#165531</a> ·
-        <a href="https://github.com/openclaw/openclaw/pull/165523">#165523</a>
       </td>
     </tr>
     <tr>
@@ -1703,16 +1753,6 @@ Merged only. Detail lives on each PR.
     </tr>
     <tr>
       <td valign="middle">
-        <img src="logos/google-cloud-go.png" width="40" height="40" alt="Google Cloud Go">
-        <strong><a href="https://github.com/googleapis/google-cloud-go">googleapis/google-cloud-go</a></strong><br>
-        Google Cloud client libraries for Go
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/googleapis/google-cloud-go/pull/20659">#20659</a>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle">
         <img src="logos/fwd.png" width="40" height="40" alt="fwd">
         <strong><a href="https://github.com/philhofer/fwd">philhofer/fwd</a></strong><br>
         Buffered Reader and Writer
@@ -2034,16 +2074,6 @@ Merged only. Detail lives on each PR.
     </tr>
     <tr>
       <td valign="middle">
-        <img src="logos/transformersjs.png" width="40" height="40" alt="transformers.js">
-        <strong><a href="https://github.com/huggingface/transformers.js">huggingface/transformers.js</a></strong><br>
-        Transformers in the browser
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/huggingface/transformers.js/pull/1781">#1781</a>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle">
         <img src="logos/torchmetrics.png" width="40" height="40" alt="torchmetrics">
         <strong><a href="https://github.com/Lightning-AI/torchmetrics">Lightning-AI/torchmetrics</a></strong><br>
         Metrics for PyTorch
@@ -2084,26 +2114,6 @@ Merged only. Detail lives on each PR.
     </tr>
     <tr>
       <td valign="middle">
-        <img src="logos/nodejs.png" width="40" height="40" alt="Node.js">
-        <strong><a href="https://github.com/nodejs/node">nodejs/node</a></strong><br>
-        Node.js JavaScript runtime
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/nodejs/node/pull/65204">#65204</a>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle">
-        <img src="logos/tailscale.png" width="40" height="40" alt="Tailscale">
-        <strong><a href="https://github.com/tailscale/hujson">tailscale/hujson</a></strong><br>
-        JSON with comments and trailing commas
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/tailscale/hujson/pull/55">#55</a>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle">
         <img src="logos/dfenet.png" width="40" height="40" alt="DFe.NET">
         <strong><a href="https://github.com/ZeusAutomacao/DFe.NET">ZeusAutomacao/DFe.NET</a></strong><br>
         Brazilian electronic invoice library
@@ -2120,16 +2130,6 @@ Merged only. Detail lives on each PR.
       </td>
       <td valign="middle">
         <a href="https://github.com/jschaedl/iban-validation/pull/129">#129</a>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle">
-        <img src="logos/aws.png" width="40" height="40" alt="AWS">
-        <strong><a href="https://github.com/aws/smithy-go">aws/smithy-go</a></strong><br>
-        Smithy code generators for Go
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/aws/smithy-go/pull/728">#728</a>
       </td>
     </tr>
     <tr>
