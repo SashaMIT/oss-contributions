@@ -262,6 +262,69 @@ Merged only. Detail lives on each PR.
     </tr>
     <tr>
       <td valign="middle">
+        <img src="logos/bitpay.png" width="40" height="40" alt="BitPay">
+        <strong><a href="https://github.com/bitpay/java-bitpay-client">bitpay/java-bitpay-client</a></strong><br>
+        Java client for the BitPay API
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/bitpay/java-bitpay-client/pull/473">#473</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/mlx.png" width="40" height="40" alt="MLX">
+        <strong><a href="https://github.com/ml-explore/mlx">ml-explore/mlx</a></strong><br>
+        Array framework for Apple silicon
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/ml-explore/mlx/pull/4668">#4668</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/opentelemetry-go-contrib.png" width="40" height="40" alt="OpenTelemetry">
+        <strong><a href="https://github.com/open-telemetry">open-telemetry</a></strong><br>
+        OpenTelemetry
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/open-telemetry/opentelemetry-go-contrib/pull/9886">go-contrib#9886</a> ·
+        <a href="https://github.com/open-telemetry/opentelemetry-go/pull/9181">go#9181</a> ·
+        <a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/51967">collector-contrib#51967</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/specter.png" width="40" height="40" alt="Specter">
+        <strong><a href="https://github.com/cryptoadvance/specter-desktop">cryptoadvance/specter-desktop</a></strong><br>
+        Desktop GUI for Bitcoin Core
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/cryptoadvance/specter-desktop/pull/2714">#2714</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/openzeppelin.png" width="40" height="40" alt="OpenZeppelin">
+        <strong><a href="https://github.com/OpenZeppelin/openzeppelin-contracts">OpenZeppelin/openzeppelin-contracts</a></strong><br>
+        Library for secure smart contract development
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/OpenZeppelin/openzeppelin-contracts/pull/6671">#6671</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/hermes-agent.png" width="40" height="40" alt="Hermes Agent">
+        <strong><a href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a></strong><br>
+        The agent that grows with you
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/NousResearch/hermes-agent/pull/178863">#178863</a>
+        (credit for <a href="https://github.com/NousResearch/hermes-agent/pull/82382">#82382</a>)
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
         <img src="logos/anza-xyz.png" width="40" height="40" alt="Agave">
         <strong><a href="https://github.com/anza-xyz/agave">anza-xyz/agave</a></strong><br>
         Solana validator client (Agave)
@@ -1421,26 +1484,6 @@ Merged only. Detail lives on each PR.
     </tr>
     <tr>
       <td valign="middle">
-        <img src="logos/bitpay.png" width="40" height="40" alt="BitPay">
-        <strong><a href="https://github.com/bitpay/java-bitpay-client">bitpay/java-bitpay-client</a></strong><br>
-        Java client for the BitPay API
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/bitpay/java-bitpay-client/pull/473">#473</a>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle">
-        <img src="logos/mlx.png" width="40" height="40" alt="MLX">
-        <strong><a href="https://github.com/ml-explore/mlx">ml-explore/mlx</a></strong><br>
-        Array framework for Apple silicon
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/ml-explore/mlx/pull/4668">#4668</a>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle">
         <img src="logos/validators.png" width="40" height="40" alt="validators">
         <strong><a href="https://github.com/python-validators/validators">python-validators/validators</a></strong><br>
         Python validators
@@ -1570,18 +1613,6 @@ Merged only. Detail lives on each PR.
       </td>
       <td valign="middle">
         <a href="https://github.com/chardet/chardet/pull/389">#389</a>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle">
-        <img src="logos/opentelemetry-go-contrib.png" width="40" height="40" alt="OpenTelemetry">
-        <strong><a href="https://github.com/open-telemetry">open-telemetry</a></strong><br>
-        OpenTelemetry
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/open-telemetry/opentelemetry-go-contrib/pull/9886">go-contrib#9886</a> ·
-        <a href="https://github.com/open-telemetry/opentelemetry-go/pull/9181">go#9181</a> ·
-        <a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/51967">collector-contrib#51967</a>
       </td>
     </tr>
     <tr>
@@ -1836,16 +1867,6 @@ Merged only. Detail lives on each PR.
     </tr>
     <tr>
       <td valign="middle">
-        <img src="logos/specter.png" width="40" height="40" alt="Specter">
-        <strong><a href="https://github.com/cryptoadvance/specter-desktop">cryptoadvance/specter-desktop</a></strong><br>
-        Desktop GUI for Bitcoin Core
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/cryptoadvance/specter-desktop/pull/2714">#2714</a>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle">
         <img src="logos/saml.png" width="40" height="40" alt="saml">
         <strong><a href="https://github.com/crewjam/saml">crewjam/saml</a></strong><br>
         SAML library for Go
@@ -2048,16 +2069,6 @@ Merged only. Detail lives on each PR.
     </tr>
     <tr>
       <td valign="middle">
-        <img src="logos/openzeppelin.png" width="40" height="40" alt="OpenZeppelin">
-        <strong><a href="https://github.com/OpenZeppelin/openzeppelin-contracts">OpenZeppelin/openzeppelin-contracts</a></strong><br>
-        Library for secure smart contract development
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/OpenZeppelin/openzeppelin-contracts/pull/6671">#6671</a>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle">
         <img src="logos/dex.png" width="40" height="40" alt="Dex">
         <strong><a href="https://github.com/dexidp/dex">dexidp/dex</a></strong><br>
         Federated OpenID Connect provider
@@ -2117,17 +2128,6 @@ Merged only. Detail lives on each PR.
         <a href="https://github.com/ronanguilloux/IsoCodes/pull/215">#215</a> ·
         <a href="https://github.com/ronanguilloux/IsoCodes/pull/216">#216</a> ·
         <a href="https://github.com/ronanguilloux/IsoCodes/pull/217">#217</a>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle">
-        <img src="logos/hermes-agent.png" width="40" height="40" alt="Hermes Agent">
-        <strong><a href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a></strong><br>
-        The agent that grows with you
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/NousResearch/hermes-agent/pull/178863">#178863</a>
-        (credit for <a href="https://github.com/NousResearch/hermes-agent/pull/82382">#82382</a>)
       </td>
     </tr>
   </tbody>
