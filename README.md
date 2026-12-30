@@ -2234,6 +2234,29 @@ Merged only. Detail lives on each PR.
         <a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/51967">#51967</a>
       </td>
     </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/isocodes.png" width="40" height="40" alt="IsoCodes">
+        <strong><a href="https://github.com/ronanguilloux/IsoCodes">ronanguilloux/IsoCodes</a></strong><br>
+        PHP library to validate standard codes
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/ronanguilloux/IsoCodes/pull/215">#215</a> ·
+        <a href="https://github.com/ronanguilloux/IsoCodes/pull/216">#216</a> ·
+        <a href="https://github.com/ronanguilloux/IsoCodes/pull/217">#217</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/hermes-agent.png" width="40" height="40" alt="Hermes Agent">
+        <strong><a href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a></strong><br>
+        The agent that grows with you
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/NousResearch/hermes-agent/pull/178863">#178863</a>
+        (credit for <a href="https://github.com/NousResearch/hermes-agent/pull/82382">#82382</a>)
+      </td>
+    </tr>
   </tbody>
 </table>
 
