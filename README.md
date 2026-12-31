@@ -2130,6 +2130,16 @@ Merged only. Detail lives on each PR.
         <a href="https://github.com/ronanguilloux/IsoCodes/pull/217">#217</a>
       </td>
     </tr>
+    <tr>
+      <td valign="middle">
+        <img src="logos/jsr.png" width="40" height="40" alt="JSR">
+        <strong><a href="https://github.com/jsr-io/jsr">jsr-io/jsr</a></strong><br>
+        The open-source package registry for modern JavaScript and TypeScript
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/jsr-io/jsr/pull/1486">#1486</a>
+      </td>
+    </tr>
   </tbody>
 </table>
 
